@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "research-brief"
+version = "0.1.0"
+description = "Chain public youtube-research, web-radar, news-watch and site-contacts outputs into one dated, cited brief where every line passes claim-gate."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ravi Shanker Chaturvedi" }]
+keywords = [
+  "research-brief",
+  "influence-engine",
+  "research-automation",
+  "source-provenance",
+  "claim-gate",
+  "citations",
+  "youtube-research",
+  "web-radar",
+  "news-watch",
+  "site-contacts",
+  "ai-agents",
+  "hermes-skill",
+  "content-operations",
+  "osint",
+  "python",
+  "cli",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Ravishankerchaturvedi/research-brief"
+Issues = "https://github.com/Ravishankerchaturvedi/research-brief/issues"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+research-brief = "research_brief.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["research_brief*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

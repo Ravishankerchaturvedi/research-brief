@@ -1,0 +1,188 @@
+{
+  "topic": "space",
+  "run_date": "2026-12-23",
+  "youtube": {
+    "kind": "video",
+    "input": "https://www.youtube.com/watch?v=blvm-NcYuoA",
+    "metadata": {
+      "id": {
+        "value": "blvm-NcYuoA",
+        "source_url": "https://www.youtube.com/watch?v=blvm-NcYuoA",
+        "field": "id"
+      },
+      "title": {
+        "value": "NASA: Best of 2026",
+        "source_url": "https://www.youtube.com/watch?v=blvm-NcYuoA",
+        "field": "title"
+      },
+      "description": {
+        "value": "As 2026 comes to a close, NASA reflects on a year defined by ignition, innovation, and exploration. Across Earth, the Moon, and deep space, we continued advancing America's leadership in space while inspiring the next generation of explorers. \n\nLearn more about the NASA missions and achievements featured in this 2026 year-end highlights video by exploring the resources below. \n\nFEATURED TOPICS: \n\n0:11 Artemis missions to the Moon: https://www.nasa.gov/specials/artemis/ \n0:41 NASA unveils Moon Base plans: https://www.nasa.gov/moonbase/ \n0:46 Space Reactor-1 Freedom: fission-powered spacecraft for the journey to Mars: https://www.nasa.gov/mission/space-reactor-1-freedom/  \n0:48 Lunar Reactor-1: NASA seeks partners to design first nuclear reactor for the Moon: https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/  \n0:49 PROMISE rover to scout the lunar frontier: https://www.nasa.gov/mission/promise/ \n0:52 CAPSTONE 02: Demonstrating autonomous cislunar space flight: https://www.nasa.gov/mission/capstone02/\n0:53 International Space Station powers research: https://www.nasa.gov/international-space-station/ \n0:57 NASA's first medical evacuation from the International Space Station: https://www.nasa.gov/blogs/commercialcrew/2026/02/25/nasas-spacex-crew-11-astronaut-update\n1:03 NASA, Boeing share update on commercial Starliner development plans: https://www.nasa.gov/news-release/nasa-boeing-share-update-on-commercial-starliner-development-plans/  \n1:08 X-59 experimental supersonic aircraft breaks the sound barrier: https://www.nasa.gov/mission/quesst/ \n1:13 Igniting Inspiration at NASA and beyond: https://www.nasa.gov/wp-content/uploads/2026/03/6-nasa-inspires.pdf?emrc=a7cc5f \n1:15 NASA opens new flight dynamics research facility: https://www.nasa.gov/news-release/nasa-opens-new-flight-dynamics-research-facility-in-virginia/  \n1:18 NASA announces X-70 experimental aircraft: https://www.nasa.gov/news-release/nasa-announces-x-70-experimental-aircraft-to-advance-flight-research/  \n1:22 Perseverance rover breaks off-world driving record: https://www.jpl.nasa.gov/news/nasas-perseverance-sets-off-world-record-for-total-distance-driven/\n1:26 Nancy Grace Roman Space Telescope launches to the cosmos: https://science.nasa.gov/mission/roman-space-telescope/ \n1:39 Voyager 1 spacecraft hits light-day milestone: https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/  \n1:47 NASA broadcasts total solar eclipse: https://science.nasa.gov/eclipses/ \n1:49 More nations join the Artemis Accords: https://www.nasa.gov/artemis-accords/ \n1:55 U.S. Space Academy established: https://www.nasa.gov/news-release/president-trump-signs-executive-order-to-create-us-space-academy/ \n2:00 Skyfall mission to survey Mars: https://science.nasa.gov/mission/skyfall/ \n2:02 Restoring NASA’s core competencies: https://www.nasa.gov/careers/restoring-nasas-core-competencies/ \n2:04 MAX POWER expo and air show takes flight: https://www.nasa.gov/maxpower/ \n2:08 NASA and NFL team up for Inspiration Tour: https://www.nasa.gov/news-release/nasa-nfl-team-up-to-showcase-space-aeronautics-innovation/  \n2:11 NASA celebrates America’s 250th birthday: https://www.nasa.gov/freedom250/\n\nCredit: NASA \nVideo Producer: Sonnet Apple \nMusic: Universal Production Music",
+        "source_url": "https://www.youtube.com/watch?v=blvm-NcYuoA",
+        "field": "description"
+      },
+      "channel": {
+        "value": "NASA",
+        "source_url": "https://www.youtube.com/watch?v=blvm-NcYuoA",
+        "field": "channel"
+      },
+      "channel_id": {
+        "value": "UCLA_DiR1FfKNvjuUpBHmylQ",
+        "source_url": "https://www.youtube.com/watch?v=blvm-NcYuoA",
+        "field": "channel_id"
+      },
+      "uploader": {
+        "value": "NASA",
+        "source_url": "https://www.youtube.com/watch?v=blvm-NcYuoA",
+        "field": "uploader"
+      },
+      "upload_date": {
+        "value": "20261222",
+        "source_url": "https://www.youtube.com/watch?v=blvm-NcYuoA",
+        "field": "upload_date"
+      },
+      "duration": {
+        "value": 144,
+        "source_url": "https://www.youtube.com/watch?v=blvm-NcYuoA",
+        "field": "duration"
+      },
+      "view_count": {
+        "value": 73864,
+        "source_url": "https://www.youtube.com/watch?v=blvm-NcYuoA",
+        "field": "view_count"
+      },
+      "like_count": {
+        "value": 2024,
+        "source_url": "https://www.youtube.com/watch?v=blvm-NcYuoA",
+        "field": "like_count"
+      },
+      "webpage_url": {
+        "value": "https://www.youtube.com/watch?v=blvm-NcYuoA",
+        "source_url": "https://www.youtube.com/watch?v=blvm-NcYuoA",
+        "field": "webpage_url"
+      }
+    },
+    "transcript": []
+  },
+  "web": {
+    "item_count": 1,
+    "items": [
+      {
+        "creator": null,
+        "metrics": null,
+        "published_at": "2022-12-07",
+        "source_type": "web",
+        "source_url": "https://www.nasa.gov/",
+        "summary": "NASA.gov brings you the latest news, images and videos from America's space agency, pioneering the future in space exploration, scientific discovery and aeronautics research.",
+        "title": "NASA"
+      }
+    ],
+    "topic": "space"
+  },
+  "news": {
+    "status": "ok",
+    "topic": "space",
+    "run_date": "2026-12-23",
+    "feeds": [
+      "https://feeds.bbci.co.uk/news/rss.xml",
+      "https://www.nasa.gov/rss/dyn/breaking_news.rss"
+    ],
+    "matches": [
+      {
+        "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+        "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
+        "published": "2026-12-22T22:28:49Z",
+        "source_url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+        "feed_url": "https://www.nasa.gov/rss/dyn/breaking_news.rss"
+      },
+      {
+        "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+        "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]",
+        "published": "2026-12-22T21:57:06Z",
+        "source_url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+        "feed_url": "https://www.nasa.gov/rss/dyn/breaking_news.rss"
+      }
+    ],
+    "errors": []
+  },
+  "contacts": {
+    "input": "nasa.gov",
+    "status": "ok",
+    "pages_fetched": [
+      "https://www.nasa.gov/"
+    ],
+    "phones": [],
+    "emails": [],
+    "whatsapp": [],
+    "contact_pages": [
+      {
+        "value": "https://www.nasa.gov/news/media-contacts/",
+        "source_url": "https://www.nasa.gov/",
+        "how": "link"
+      },
+      {
+        "value": "https://www.nasa.gov/about/",
+        "source_url": "https://www.nasa.gov/",
+        "how": "link"
+      },
+      {
+        "value": "https://www.nasa.gov/careers/",
+        "source_url": "https://www.nasa.gov/",
+        "how": "link"
+      },
+      {
+        "value": "https://www.nasa.gov/contact-2/",
+        "source_url": "https://www.nasa.gov/",
+        "how": "link"
+      },
+      {
+        "value": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+        "source_url": "https://www.nasa.gov/",
+        "how": "link"
+      },
+      {
+        "value": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+        "source_url": "https://www.nasa.gov/",
+        "how": "link"
+      },
+      {
+        "value": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
+        "source_url": "https://www.nasa.gov/",
+        "how": "link"
+      },
+      {
+        "value": "https://www.nasa.gov/news/nasa-media-contacts/",
+        "source_url": "https://www.nasa.gov/",
+        "how": "link"
+      },
+      {
+        "value": "https://www.nasa.gov/contact-nasa/",
+        "source_url": "https://www.nasa.gov/",
+        "how": "link"
+      }
+    ],
+    "socials": [
+      {
+        "value": "https://www.facebook.com/NASA",
+        "source_url": "https://www.nasa.gov/",
+        "how": "social-link"
+      },
+      {
+        "value": "https://www.instagram.com/nasa/",
+        "source_url": "https://www.nasa.gov/",
+        "how": "social-link"
+      },
+      {
+        "value": "https://x.com/NASA",
+        "source_url": "https://www.nasa.gov/",
+        "how": "social-link"
+      },
+      {
+        "value": "https://www.youtube.com/@NASA",
+        "source_url": "https://www.nasa.gov/",
+        "how": "social-link"
+      }
+    ],
+    "robots_blocked": [],
+    "errors": []
+  }
+}

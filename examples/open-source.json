@@ -1,0 +1,216 @@
+{
+  "topic": "open source",
+  "run_date": "2026-12-23",
+  "youtube": {
+    "kind": "video",
+    "input": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+    "metadata": {
+      "id": {
+        "value": "aqz-KE-bpKQ",
+        "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+        "field": "id"
+      },
+      "title": {
+        "value": "Big Buck Bunny 60fps 4K - Official Blender Foundation Short Film",
+        "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+        "field": "title"
+      },
+      "description": {
+        "value": "UHD High Frame rate version of the iconic short film by Blender, Big Buck Bunny. More info:  https://studio.blender.org/projects/big-buck-bunny/\n\nLearn more about this UHD high frame-rate version at: http://bbb3d.renderfarming.net",
+        "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+        "field": "description"
+      },
+      "channel": {
+        "value": "Blender",
+        "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+        "field": "channel"
+      },
+      "channel_id": {
+        "value": "UCSMOQeBJ2RAnuFungnQOxLg",
+        "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+        "field": "channel_id"
+      },
+      "uploader": {
+        "value": "Blender",
+        "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+        "field": "uploader"
+      },
+      "upload_date": {
+        "value": "20141110",
+        "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+        "field": "upload_date"
+      },
+      "duration": {
+        "value": 635,
+        "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+        "field": "duration"
+      },
+      "view_count": {
+        "value": 23717199,
+        "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+        "field": "view_count"
+      },
+      "like_count": {
+        "value": 111076,
+        "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+        "field": "like_count"
+      },
+      "webpage_url": {
+        "value": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+        "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+        "field": "webpage_url"
+      }
+    },
+    "transcript": []
+  },
+  "web": {
+    "item_count": 2,
+    "items": [
+      {
+        "creator": null,
+        "metrics": null,
+        "published_at": "2006-07-07",
+        "source_type": "web",
+        "source_url": "https://opensource.org/osd",
+        "summary": "Introduction Open source doesn’t just mean access to the source code. The distribution terms of open source software must comply with the following criteria: 1. Free Redistribution The licens…",
+        "title": "The Open Source Definition – Open Source Initiative"
+      },
+      {
+        "creator": "Blender",
+        "metrics": {
+          "duration": 596
+        },
+        "published_at": "2012-01-10",
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+        "summary": "A public Blender Foundation short film.",
+        "title": "Big Buck Bunny 60fps 4K - Official Blender Foundation Short Film"
+      }
+    ],
+    "topic": "open source"
+  },
+  "news": {
+    "status": "ok",
+    "topic": "open source",
+    "run_date": "2026-12-23",
+    "feeds": [
+      "https://opensource.org/feed"
+    ],
+    "matches": [
+      {
+        "title": "The TRACE Act Would Chill Open Source Development, Stifle Competition",
+        "summary": "If enacted, the TRACE Act would have a major chilling effect on the development and sharing of open source AI at a time when proprietary models are already dominating the market.",
+        "published": "2026-12-22T20:54:26Z",
+        "source_url": "https://opensource.org/blog/the-trace-act-would-chill-open-source-development-stifle-competition",
+        "feed_url": "https://opensource.org/feed"
+      },
+      {
+        "title": "ATO 2026: The OSI Must Do More When It Comes To Open Source Education and Advocacy",
+        "summary": "Duane O'Brien, OSI Executive Director, and Ruth Suehle,  OSI Board of Directors Vice Chair, led the conversation \"The OSI Must Do More When It Comes To Open Source Education and Advocacy\" in the State of the Source track at All Things Open.",
+        "published": "2026-12-02T09:56:39Z",
+        "source_url": "https://opensource.org/blog/ato-2026-the-osi-must-do-more-when-it-comes-to-open-source-education-and-advocacy",
+        "feed_url": "https://opensource.org/feed"
+      }
+    ],
+    "errors": []
+  },
+  "contacts": {
+    "input": "wikimediafoundation.org",
+    "status": "ok",
+    "pages_fetched": [
+      "https://wikimediafoundation.org",
+      "https://wikimediafoundation.org/contact/"
+    ],
+    "phones": [
+      {
+        "value": "<phone hidden>",
+        "source_url": "https://wikimediafoundation.org/contact/",
+        "how": "text"
+      },
+      {
+        "value": "<phone hidden>",
+        "source_url": "https://wikimediafoundation.org/contact/",
+        "how": "text"
+      }
+    ],
+    "emails": [
+      {
+        "value": "<email hidden>",
+        "source_url": "https://wikimediafoundation.org/contact/",
+        "how": "mailto-link"
+      },
+      {
+        "value": "<email hidden>",
+        "source_url": "https://wikimediafoundation.org/contact/",
+        "how": "mailto-link"
+      },
+      {
+        "value": "<email hidden>",
+        "source_url": "https://wikimediafoundation.org/contact/",
+        "how": "mailto-link"
+      },
+      {
+        "value": "<email hidden>",
+        "source_url": "https://wikimediafoundation.org/contact/",
+        "how": "mailto-link"
+      },
+      {
+        "value": "<email hidden>",
+        "source_url": "https://wikimediafoundation.org/contact/",
+        "how": "mailto-link"
+      }
+    ],
+    "whatsapp": [],
+    "contact_pages": [
+      {
+        "value": "https://wikimediafoundation.org/contact/",
+        "source_url": "https://wikimediafoundation.org",
+        "how": "link"
+      }
+    ],
+    "socials": [
+      {
+        "value": "https://www.instagram.com/wikimediafoundation/",
+        "source_url": "https://wikimediafoundation.org",
+        "how": "social-link"
+      },
+      {
+        "value": "https://www.facebook.com/wikimediafoundation/",
+        "source_url": "https://wikimediafoundation.org",
+        "how": "social-link"
+      },
+      {
+        "value": "https://www.linkedin.com/company/wikimedia-foundation",
+        "source_url": "https://wikimediafoundation.org",
+        "how": "social-link"
+      },
+      {
+        "value": "https://www.tiktok.com/@wikipedia",
+        "source_url": "https://wikimediafoundation.org",
+        "how": "social-link"
+      },
+      {
+        "value": "https://www.linkedin.com/company/wikipedia-the-free-encyclopedia/",
+        "source_url": "https://wikimediafoundation.org",
+        "how": "social-link"
+      },
+      {
+        "value": "https://www.instagram.com/wikipedia/",
+        "source_url": "https://wikimediafoundation.org",
+        "how": "social-link"
+      },
+      {
+        "value": "https://www.facebook.com/wikipedia",
+        "source_url": "https://wikimediafoundation.org",
+        "how": "social-link"
+      },
+      {
+        "value": "https://www.youtube.com/@wikipedia",
+        "source_url": "https://wikimediafoundation.org",
+        "how": "social-link"
+      }
+    ],
+    "robots_blocked": [],
+    "errors": []
+  }
+}

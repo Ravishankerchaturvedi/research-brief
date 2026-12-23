@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>research-brief — one dated, cited brief from public research tools</title>
+<style>
+  :root { color-scheme: light dark; --ink: #17202a; --muted: #5b6773; --line: #d9e0e6; --bg: #f7f9fb; --card: #ffffff; --accent: #0b6b5f; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #e8eef3; --muted: #9aa8b4; --line: #2b3742; --bg: #10161c; --card: #161f27; --accent: #4fd1bd; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 20px 80px; }
+  h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; margin: 0 0 12px; letter-spacing: -0.02em; }
+  .lede { font-size: 1.15rem; color: var(--muted); margin: 0 0 20px; }
+  .part { font-size: 0.95rem; color: var(--muted); margin: 0 0 32px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; margin: 20px 0; }
+  h2 { font-size: 1.05rem; margin: 0 0 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); }
+  pre { overflow-x: auto; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 14px; font-size: 0.9rem; line-height: 1.5; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  a { color: var(--accent); }
+  .foot { color: var(--muted); font-size: 0.92rem; margin-top: 36px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>research-brief</h1>
+  <p class="lede">Chain public YouTube, web, news-feed and contact-channel research into one dated, cited brief where every line passes claim-gate.</p>
+  <p class="part">Part #09 of the Influence Engine parts series (Think step).</p>
+
+  <section>
+    <h2>Quickstart</h2>
+    <pre><code>pip install git+https://github.com/Ravishankerchaturvedi/research-brief
+research-brief examples/open-source.json --json</code></pre>
+    <p>Real output, run on 2026-12-23 (trimmed). Contact values are masked by default; every line keeps its source URL and check date.</p>
+    <pre><code>{
+  "topic": "open source",
+  "run_date": "2026-12-23",
+  "line_count": 22,
+  "sections": {"contact": 16, "news": 2, "web": 2, "youtube": 2},
+  "gate": {"status": "pass", "rows": 22, "max_age_days": 30},
+  "lines": [
+    {
+      "claim": "YouTube video: Big Buck Bunny 60fps 4K - Official Blender Foundation Short Film",
+      "evidence_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+      "evidence_quote": "Big Buck Bunny 60fps 4K - Official Blender Foundation Short Film",
+      "checked_at": "2026-12-23",
+      "section": "youtube"
+    },
+    {
+      "claim": "Published phone channel (text): &lt;phone hidden&gt;",
+      "evidence_url": "https://wikimediafoundation.org/contact/",
+      "evidence_quote": "&lt;phone hidden&gt;",
+      "checked_at": "2026-12-23",
+      "section": "contact"
+    }
+  ]
+}</code></pre>
+  </section>
+
+  <section>
+    <h2>Hermes Agent</h2>
+    <pre><code>hermes skills install https://raw.githubusercontent.com/Ravishankerchaturvedi/research-brief/main/skills/research-brief/SKILL.md</code></pre>
+  </section>
+
+  <section>
+    <h2>What it will not do</h2>
+    <p>It does not scrape or invent claims. It reads the JSON outputs of youtube-research, web-radar, news-watch and site-contacts, drops items without provenance, masks contact values by default and refuses any brief whose lines fail the claim-gate rules. Use claim-gate check --live when you also need each quote confirmed on the live page.</p>
+  </section>
+
+  <p class="foot">MIT licensed. Read the code, the tests and the limits in <a href="https://github.com/Ravishankerchaturvedi/research-brief">the repository</a>.</p>
+</main>
+</body>
+</html>

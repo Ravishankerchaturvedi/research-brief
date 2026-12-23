@@ -1,0 +1,208 @@
+{
+  "topic": "science",
+  "run_date": "2026-12-23",
+  "youtube": {
+    "kind": "video",
+    "input": "https://www.youtube.com/watch?v=VsuJ_HCfFUQ",
+    "metadata": {
+      "id": {
+        "value": "VsuJ_HCfFUQ",
+        "source_url": "https://www.youtube.com/watch?v=VsuJ_HCfFUQ",
+        "field": "id"
+      },
+      "title": {
+        "value": "Space Out: NASA's Roman Space Telescope",
+        "source_url": "https://www.youtube.com/watch?v=VsuJ_HCfFUQ",
+        "field": "title"
+      },
+      "description": {
+        "value": "Turn on, tune in, and space out to relaxing music and stunning ultra-high-definition visuals of the first images from NASA's Roman Space Telescope.\n\nThis video showcases all six of Roman’s first images from its Wide Field Instrument. In order, they are:\n\n- [00:20] The Carina Nebula Complex. A star-forming region 7,600 light-years away and home to the Cosmic Cliffs.\n- [05:52] The Large Magellanic Cloud. A dwarf galaxy 163,000 light-years away and one of the best-measured regions in the universe.\n- [10:49] The Orion Nebula. A star-forming region 1,400 light-years away. The image is filled with active young stars and made from 8 Roman fields of view.\n- [16:47] Abell 3128. A galaxy cluster located 840 million light-years from Earth. Every object that doesn’t have spikes is an entire galaxy. \n- [21:27] The center of the Milky Way Galaxy, 26,000 light-years away. This image is 100,000 pixels across and contains a supermassive black hole in the densest region.\n- [27:05] Fornax A. A large lenticular galaxy 60 million light-years from Earth. Roman can see individual stars in its wispy arms, formed by ancient encounters with other galaxies.\n\nLearn more about Roman's first images: https://science.nasa.gov/mission/roman-space-telescope/first-images/\nCheck out our full Space Out series on NASA+: https://plus.nasa.gov/series/space-out/",
+        "source_url": "https://www.youtube.com/watch?v=VsuJ_HCfFUQ",
+        "field": "description"
+      },
+      "channel": {
+        "value": "NASA",
+        "source_url": "https://www.youtube.com/watch?v=VsuJ_HCfFUQ",
+        "field": "channel"
+      },
+      "channel_id": {
+        "value": "UCLA_DiR1FfKNvjuUpBHmylQ",
+        "source_url": "https://www.youtube.com/watch?v=VsuJ_HCfFUQ",
+        "field": "channel_id"
+      },
+      "uploader": {
+        "value": "NASA",
+        "source_url": "https://www.youtube.com/watch?v=VsuJ_HCfFUQ",
+        "field": "uploader"
+      },
+      "upload_date": {
+        "value": "20261222",
+        "source_url": "https://www.youtube.com/watch?v=VsuJ_HCfFUQ",
+        "field": "upload_date"
+      },
+      "duration": {
+        "value": 1881,
+        "source_url": "https://www.youtube.com/watch?v=VsuJ_HCfFUQ",
+        "field": "duration"
+      },
+      "view_count": {
+        "value": 95818,
+        "source_url": "https://www.youtube.com/watch?v=VsuJ_HCfFUQ",
+        "field": "view_count"
+      },
+      "like_count": {
+        "value": 2580,
+        "source_url": "https://www.youtube.com/watch?v=VsuJ_HCfFUQ",
+        "field": "like_count"
+      },
+      "webpage_url": {
+        "value": "https://www.youtube.com/watch?v=VsuJ_HCfFUQ",
+        "source_url": "https://www.youtube.com/watch?v=VsuJ_HCfFUQ",
+        "field": "webpage_url"
+      }
+    },
+    "transcript": []
+  },
+  "web": {
+    "item_count": 1,
+    "items": [
+      {
+        "creator": null,
+        "metrics": null,
+        "published_at": "2023-03-07",
+        "source_type": "web",
+        "source_url": "https://science.nasa.gov/",
+        "summary": "NASA Science seeks to discover the secrets of space, the origins of the universe, search for life elsewhere, and protect and improve life on Earth.",
+        "title": "NASA Science"
+      }
+    ],
+    "topic": "science"
+  },
+  "news": {
+    "status": "ok",
+    "topic": "science",
+    "run_date": "2026-12-23",
+    "feeds": [
+      "https://feeds.bbci.co.uk/news/rss.xml",
+      "https://www.nasa.gov/rss/dyn/breaking_news.rss"
+    ],
+    "matches": [
+      {
+        "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+        "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing […]",
+        "published": "2026-12-23T05:05:00Z",
+        "source_url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+        "feed_url": "https://www.nasa.gov/rss/dyn/breaking_news.rss"
+      },
+      {
+        "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+        "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]",
+        "published": "2026-12-22T05:05:00Z",
+        "source_url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+        "feed_url": "https://www.nasa.gov/rss/dyn/breaking_news.rss"
+      }
+    ],
+    "errors": []
+  },
+  "contacts": {
+    "input": "science.nasa.gov",
+    "status": "ok",
+    "pages_fetched": [
+      "https://science.nasa.gov"
+    ],
+    "phones": [],
+    "emails": [],
+    "whatsapp": [],
+    "contact_pages": [
+      {
+        "value": "https://science.nasa.gov/about/",
+        "source_url": "https://science.nasa.gov",
+        "how": "link"
+      },
+      {
+        "value": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
+        "source_url": "https://science.nasa.gov",
+        "how": "link"
+      },
+      {
+        "value": "https://science.nasa.gov/about-us/",
+        "source_url": "https://science.nasa.gov",
+        "how": "link"
+      },
+      {
+        "value": "https://science.nasa.gov/about-us/bios/",
+        "source_url": "https://science.nasa.gov",
+        "how": "link"
+      },
+      {
+        "value": "https://science.nasa.gov/about-us/science-strategy/",
+        "source_url": "https://science.nasa.gov",
+        "how": "link"
+      },
+      {
+        "value": "https://science.nasa.gov/about-us/ocsdo/",
+        "source_url": "https://science.nasa.gov",
+        "how": "link"
+      },
+      {
+        "value": "https://science.nasa.gov/about-us/nasa-science-archives/",
+        "source_url": "https://science.nasa.gov",
+        "how": "link"
+      },
+      {
+        "value": "https://science.nasa.gov/about-us/communications/",
+        "source_url": "https://science.nasa.gov",
+        "how": "link"
+      },
+      {
+        "value": "https://science.nasa.gov/about-us/contact-us",
+        "source_url": "https://science.nasa.gov",
+        "how": "link"
+      },
+      {
+        "value": "https://science.nasa.gov/about-us/science-workforce-initiatives/",
+        "source_url": "https://science.nasa.gov",
+        "how": "link"
+      },
+      {
+        "value": "https://science.nasa.gov/about-us/science-strategy/?utm_source=science&utm_medium=web&utm_campaign=science_home",
+        "source_url": "https://science.nasa.gov",
+        "how": "link"
+      },
+      {
+        "value": "https://science.nasa.gov/about-us/job-opportunities/?utm_source=science&utm_medium=web&utm_campaign=science_home",
+        "source_url": "https://science.nasa.gov",
+        "how": "link"
+      }
+    ],
+    "socials": [
+      {
+        "value": "https://youtu.be/_SONK-B3G6Q?si=x98F4lEyMh_aCtyu",
+        "source_url": "https://science.nasa.gov",
+        "how": "social-link"
+      },
+      {
+        "value": "https://www.facebook.com/NASA",
+        "source_url": "https://science.nasa.gov",
+        "how": "social-link"
+      },
+      {
+        "value": "https://www.instagram.com/nasa/",
+        "source_url": "https://science.nasa.gov",
+        "how": "social-link"
+      },
+      {
+        "value": "https://x.com/NASA",
+        "source_url": "https://science.nasa.gov",
+        "how": "social-link"
+      },
+      {
+        "value": "https://www.youtube.com/@NASA",
+        "source_url": "https://science.nasa.gov",
+        "how": "social-link"
+      }
+    ],
+    "robots_blocked": [],
+    "errors": []
+  }
+}
