@@ -5,10 +5,10 @@ version: 0.1.0
 author: Ravi Shanker Chaturvedi
 license: MIT
 platforms: [linux, macos, windows]
-tags: [research, influence-engine, citations, provenance, ai-agents]
+tags: [research, citations, provenance, ai-agents]
 metadata:
   hermes:
-    tags: [Research, Influence-Engine, Citations, Provenance, AI-Agents]
+    tags: [Research, Citations, Provenance, AI-Agents]
 ---
 
 # research-brief

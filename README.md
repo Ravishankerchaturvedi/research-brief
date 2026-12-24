@@ -7,8 +7,6 @@
 
 **Chain public YouTube, web, news-feed and contact-channel research into one dated, cited brief where every line passes claim-gate.**
 
-Part #09 of the Influence Engine parts series (Think step).
-
 ## Problem
 
 Research from several public tools arrives as different JSON shapes, each with its own idea of provenance. Merging them by hand loses the source URL, the quote and the check date, and an agent can then quote a line that cannot be verified. `research-brief` normalises the outputs of `youtube-research`, `web-radar`, `news-watch` and `site-contacts` into one brief where every line carries `claim`, `evidence_url`, `evidence_quote` and `checked_at`, and refuses the brief if any line fails the claim gate.
